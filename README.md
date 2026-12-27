@@ -23,4 +23,4 @@ only — never commit them.
 
 Results land in `results/experiment.json`. The committed results are from the real
 2026-12-26 run (10 rounds sent to Sentry Cloud): v1 input 258 tokens/round vs v2 124
-(−52%), total 544 vs 329 (−40%), latency 6.80s vs 5.56s (−18%), fallbacks 0/5.
+(−52%), total 558 vs 333 (−40%), latency 6.57s vs 4.81s (−27%), fallbacks 0/5.
